@@ -43,8 +43,8 @@ author_profile: true
 **Recommended Citation**: Sanyal, Anirban and Harrison Shieh. (2024). "Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy." *Working Paper*.
 <br>
 
-<div class="research-buttons">
-  <a href="https://www.dropbox.com/scl/fi/sp8bg10zhucgyf0ol6wwu/PBOCGlobalSpillovers.pdf?rlkey=lbo7eqdnveugiggb1qocibz6o&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Download Paper</a>
+<div class="research-buttons" style="display: flex; align-items: center; flex-wrap: nowrap; gap: 0.5rem;">
+  <a href="https://www.dropbox.com/scl/fi/sp8bg10zhucgyf0ol6wwu/PBOCGlobalSpillovers.pdf?rlkey=lbo7eqdnveugiggb1qocibz6o&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Download Paper</a> <a href="https://www.dropbox.com/scl/fi/mzy2t6wp2up36ypzzh77t/HarrisonShieh_PBOCSpillovers.pdf?rlkey=fskttfuu6kijwrcbe27zssx6a&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Slides</a>
 </div>
 
 ## This Time Is (Mostly) Different: U.S. Tightening Cycles and Global Resilience in the 1980s vs 2020s
