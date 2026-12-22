@@ -9,6 +9,18 @@ author_profile: true
 
 <h1 style="text-align: center;">Published Papers </h1>
 ---
+## Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy
+### Joint w/ Anirban Sanyal. Forthcoming in *European Economic Review*.
+
+**Abstract**: We evaluate the role production linkages play in the global transmission of Chinese monetary policy shocks through global stock returns. Using a heterogeneous spatial autoregression (SAR) with identified Chinese monetary policy shocks, we explore how shocks propagate upstream and downstream through a supply-chain channel of monetary policy. We highlight that the type of monetary policy shock matters: Target shocks transmit primarily through supply chains and Path shocks operate through an additional non-network financial spillover component. On average, firms connected to the Chinese production network show negative country-industry-level annualized equity returns in response to contractionary monetary policy. Across the three weighting matrices, network magnitude shares for Target shocks range between 74.33–93.44% upstream and 93.61–97.38% downstream. For Path shocks, shares range between 52.13–57.05% and 48.38–50.54%. Combined, this suggests a role for supply-chain transmission of monetary policy shocks. Additionally, we find that compared with US monetary policy shocks, Chinese shocks do not move global risk measures, with Path responses consistent with expectations or information effects. Our results underscore the role global supply chains play in China's increasing influence on global markets.
+
+**Recommended Citation**: Shieh, Harrison and Anirban Sanyal. (Forthcoming). "Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy." *European Economic Review*.
+<br>
+
+<div class="research-buttons" style="display: flex; align-items: center; flex-wrap: nowrap; gap: 0.5rem;">
+  <a href="https://www.dropbox.com/scl/fi/sp8bg10zhucgyf0ol6wwu/PBOCGlobalSpillovers.pdf?rlkey=lbo7eqdnveugiggb1qocibz6o&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Download Paper</a> <a href="https://www.dropbox.com/scl/fi/mzy2t6wp2up36ypzzh77t/HarrisonShieh_PBOCSpillovers.pdf?rlkey=fskttfuu6kijwrcbe27zssx6a&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Slides</a>
+</div>
+
 ## Can You Hear Me Now? Identifying the Effect of Chinese Monetary Policy Announcements 
 ### Published in *Journal of International Money and Finance*, 2024
 
@@ -33,20 +45,6 @@ author_profile: true
 
 <h1 style="text-align: center;"> Working Papers </h1>
 ---
-## Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy
-### Joint w/ Anirban Sanyal. *UC Santa Cruz CAFIN Working Paper No. 2512* (Revisions Requested at the European Economic Review), 2026. 
-
-**Abstract**: We evaluate the role production linkages play in the global transmission of Chinese monetary policy shocks through global stock returns. Using a heterogeneous spatial autoregression (SAR) with identified Chinese monetary policy shocks, we explore how shocks propagate upstream and downstream through a supply-chain channel of monetary policy. We highlight that the type of monetary policy shock matters: Target shocks transmit almost entirely through supply-chains and Path shocks operate through an additional non-network financial spillover component. On average, firms connected to the Chinese production network show negative country-industry level annualized equity returns in response to contractionary monetary policy. Notably, 86-99% of the observed responses to Target shocks and 47-57% of Path shocks can be attributed to the network effect of firms being connected across global supply-chains, with the downstream component showing a larger effect, indicating that a supply-chain channel is a dominant policy transmission channel for China. We also find that compared with US monetary policy shocks, Chinese shocks do not move global risk measures, with Path responses consistent with expectations or information effects. Our results underscore the role global supply-chains play in China's increasing influence on global markets. 
-
-
-
-**Recommended Citation**: Sanyal, Anirban and Harrison Shieh. (2024). "Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy." *Working Paper*.
-<br>
-
-<div class="research-buttons" style="display: flex; align-items: center; flex-wrap: nowrap; gap: 0.5rem;">
-  <a href="https://www.dropbox.com/scl/fi/sp8bg10zhucgyf0ol6wwu/PBOCGlobalSpillovers.pdf?rlkey=lbo7eqdnveugiggb1qocibz6o&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Download Paper</a> <a href="https://www.dropbox.com/scl/fi/mzy2t6wp2up36ypzzh77t/HarrisonShieh_PBOCSpillovers.pdf?rlkey=fskttfuu6kijwrcbe27zssx6a&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Slides</a>
-</div>
-
 ## This Time Is (Mostly) Different: U.S. Tightening Cycles and Global Resilience in the 1980s vs 2020s
 ### Joint w/ Drishan Banerjee and Galina Hale. *NBER Working Paper No. 35673; CEPR Discussion Paper No. DP21874*, 2026.
 

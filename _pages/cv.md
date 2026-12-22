@@ -12,7 +12,7 @@ This is a short version of my CV. My full CV can be downloaded by clicking the l
 ## <span style="color: #00579C;">Research Interests</span>
 Monetary Policy, Macrofinance, Chinese Economy, and International Finance
 ## <span style="color: #00579C;">Education</span>
-*Ph.D. in Economics*
+*Ph.D. / M.A. in Economics*
 <br>
 **The University of California, Santa Cruz** (Sep. 2018 - Jun. 2024)  
 
@@ -33,7 +33,7 @@ Monetary Policy, Macrofinance, Chinese Economy, and International Finance
 <br>
 **Vassar College** (Aug. 2024 - Present)  
 
-*2024 Spring Dissertation Fellow*
+*Spring Dissertation Fellow*
 <br>
 **The Federal Reserve Bank of Boston** (Apr. 2022 - Jun. 2022)  
 
@@ -43,16 +43,16 @@ Monetary Policy, Macrofinance, Chinese Economy, and International Finance
 
 ## <span style="color: #00579C;">Invited Seminars and Conference Presentations</span>
 
-**2026** AALAC Monetary Economics Workshop (Discussant), Grinnell College; Conference of Macroeconomists at Liberal Arts Colleges; St. Olaf College 
+**2026** AALAC Monetary Economics Workshop (Discussant), Grinnell College; Conference of Macroeconomists at Liberal Arts Colleges, St. Olaf College/Carleton College; Loyola Marymount University Seminar; Hong Kong University of Science and Technology (HKUST) Seminar
 
-**2025** Midwest Macro, KC Fed; 7th Annual China International Conference in Macro, Wuhan University; 100th WEAI Annual Conference, San Francisco; Asian Economic Development Conference, Peking University; Econometric Society World Congress, Seoul; 
+**2025** Midwest Macro, KC Fed; 7th Annual China International Conference in Macro, Wuhan University; 100th WEAI Annual Conference, San Francisco; Asian Economic Development Conference, Peking University; Econometric Society World Congress, Seoul
 
-**2024**: The Chinese Economists Society North America Conference, Bucknell College; WEAI 99th Annual Conference, Seattle; Asian Economic Development Conference, Seoul National University; NBER China Working Group Fall Meeting, Liaoning University; Haverford College Seminar  
+**2024**: The Chinese Economists Society North America Conference, Bucknell University; WEAI 99th Annual Conference, Seattle; Asian Economic Development Conference, Seoul National University; NBER China Working Group Fall Meeting, Liaoning University; Haverford College Economics Seminar  
 
 **2022**: CSU Fullerton Department Brownbag
 
 ## <span style="color: #00579C;">Referee Service</span>
-Journal of Money, Credit, and Banking; Journal of International Money and Finance; Review of World Economics; Emerging Markets Review; Economic Modeling
+Journal of Money, Credit, and Banking; Journal of International Money and Finance; Economic Modeling; Emerging Markets Review; Review of World Economics; International Finance
 
 
 
