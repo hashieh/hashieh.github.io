@@ -17,6 +17,12 @@ japan_2026_gallery:
   - image_path: /images/gallery/12 - DSCF3303.JPG
     url: /images/gallery/12 - DSCF3303.JPG
     title: "Shibuya, Tokyo, Japan. <br> Shot on: Fujifilm GFX100RF using Ilford HP-5 Simulation"
+  - image_path: /images/gallery/17 - DSCF3076.jpg
+    url: /images/gallery/17 - DSCF3076.jpg
+    title: "Shibuya, Tokyo, Japan. <br> Shot on: Fujifilm GFX100RF using Ilford HP-5 Simulation"
+  - image_path: /images/gallery/18 - DSCF3170.jpg
+    url: /images/gallery/18 - DSCF3170.jpg
+    title: "Shibuya, Tokyo, Japan. <br> Shot on: Fujifilm GFX100RF using Anime Simulation"
 nyc_2026_gallery:
   - image_path: /images/gallery/07 - spideyny.jpg
     url: /images/gallery/07 - spideyny.jpg
