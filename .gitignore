@@ -10,3 +10,6 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+
+# Keep original gallery photos as local backups
+/images/gallery/Travel 2025-2026/
