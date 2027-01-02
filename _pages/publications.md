@@ -10,15 +10,18 @@ author_profile: true
 <h1 style="text-align: center;">Published Papers </h1>
 ---
 ## Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy
-### Joint w/ Anirban Sanyal. Forthcoming in *European Economic Review*.
+### Joint w/ Anirban Sanyal. Forthcoming in *European Economic Review*, 2027.
 
 **Abstract**: We evaluate the role production linkages play in the global transmission of Chinese monetary policy shocks through global stock returns. Using a heterogeneous spatial autoregression (SAR) with identified Chinese monetary policy shocks, we explore how shocks propagate upstream and downstream through a supply-chain channel of monetary policy. We highlight that the type of monetary policy shock matters: Target shocks transmit primarily through supply chains and Path shocks operate through an additional non-network financial spillover component. On average, firms connected to the Chinese production network show negative country-industry-level annualized equity returns in response to contractionary monetary policy. Across the three weighting matrices, network magnitude shares for Target shocks range between 74.33–93.44% upstream and 93.61–97.38% downstream. For Path shocks, shares range between 52.13–57.05% and 48.38–50.54%. Combined, this suggests a role for supply-chain transmission of monetary policy shocks. Additionally, we find that compared with US monetary policy shocks, Chinese shocks do not move global risk measures, with Path responses consistent with expectations or information effects. Our results underscore the role global supply chains play in China's increasing influence on global markets.
 
-**Recommended Citation**: Shieh, Harrison and Anirban Sanyal. (Forthcoming). "Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy." *European Economic Review*.
+**Recommended Citation**: Shieh, Harrison and Anirban Sanyal. (2027). "Journey to the (North, South, East, and) West: Global Spillovers of Chinese Monetary Policy." *European Economic Review*. [https://doi.org/10.1016/j.euroecorev.2026.105570](https://doi.org/10.1016/j.euroecorev.2026.105570).
 <br>
 
-<div class="research-buttons" style="display: flex; align-items: center; flex-wrap: nowrap; gap: 0.5rem;">
-  <a href="https://www.dropbox.com/scl/fi/sp8bg10zhucgyf0ol6wwu/PBOCGlobalSpillovers.pdf?rlkey=lbo7eqdnveugiggb1qocibz6o&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Download Paper</a> <a href="https://www.dropbox.com/scl/fi/mzy2t6wp2up36ypzzh77t/HarrisonShieh_PBOCSpillovers.pdf?rlkey=fskttfuu6kijwrcbe27zssx6a&dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Slides</a>
+<div class="research-buttons">
+  <a href="https://doi.org/10.1016/j.euroecorev.2026.105570" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Download Paper</a>
+  <a href="https://www.dropbox.com/scl/fi/j1y7w3ya6wox94f3ao1w4/EEREV-D-25-01309R2_manuscript.pdf?rlkey=qflppf9xywhqz3tj6jyh5c28k&amp;dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Working Paper Version</a>
+  <a href="https://www.dropbox.com/scl/fi/scv5ryfqcykw4r6rf5zdc/EEREV-D-25-01309R2_appendix_B.pdf?rlkey=w7299tcec42p7w8gtdhekgipv&amp;dl=0" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Supplemental Online Appendix</a>
+  <a href="https://github.com/hashieh/PBOC_Spillovers_Replication" style="display: inline-block; background-color: #00579C; color: white; padding: 10px 20px; text-align: center; text-decoration: none; font-size: inherit; border-radius: 12px; transition: background-color 0.3s;">Replication Code</a>
 </div>
 
 ## Can You Hear Me Now? Identifying the Effect of Chinese Monetary Policy Announcements 
