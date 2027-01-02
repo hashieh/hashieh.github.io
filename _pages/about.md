@@ -14,6 +14,10 @@ redirect_from:
   <h2 id="recent-updates-heading">Recent Updates</h2>
   <div class="recent-updates__list">
     <div class="recent-update">
+      <time class="recent-update__date" datetime="2027-01-01">January 1st 2027</time>
+      <p class="recent-update__text">Happy New Year! Excited to announce my old JMP (w/ Anirban Sanyal) is now forthcoming at the EER. DOI here: <a href="https://doi.org/10.1016/j.euroecorev.2026.105570">10.1016/j.euroecorev.2026.105570</a></p>
+    </div>
+    <div class="recent-update">
       <time class="recent-update__date" datetime="2026-08-26">August 26th 2026</time>
       <p class="recent-update__text">A working paper version of <em>This Time Is (Mostly) Different: U.S. Tightening Cycles and Global Resilience in the 1980s vs 2020s</em>, joint with Drishan Banerjee and Galina Hale has been posted on NBER and CEPR. (<a href="https://cepr.org/publications/dp21874">CEPR</a>; <a href="https://www.nber.org/papers/w35673">NBER</a>).</p>
     </div>
